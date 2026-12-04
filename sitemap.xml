@@ -5,13 +5,71 @@
     <loc>https://clipo.help/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://clipo.help/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://clipo.help/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://clipo.help/es/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://clipo.help/ar/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://clipo.help/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://clipo.help/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clipo.help/" />
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://clipo.help/fr/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://clipo.help/fr/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://clipo.help/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://clipo.help/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://clipo.help/es/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://clipo.help/ar/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://clipo.help/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://clipo.help/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clipo.help/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://clipo.help/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clipo.help/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://clipo.help/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://clipo.help/es/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://clipo.help/ar/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://clipo.help/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://clipo.help/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clipo.help/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://clipo.help/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clipo.help/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://clipo.help/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://clipo.help/es/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://clipo.help/ar/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://clipo.help/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://clipo.help/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clipo.help/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://clipo.help/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clipo.help/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://clipo.help/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://clipo.help/es/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://clipo.help/ar/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://clipo.help/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://clipo.help/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clipo.help/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://clipo.help/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clipo.help/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://clipo.help/fr/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://clipo.help/es/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://clipo.help/ar/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://clipo.help/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://clipo.help/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clipo.help/" />
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>

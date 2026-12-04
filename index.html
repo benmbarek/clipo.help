@@ -4,24 +4,31 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Clipo — Offline Social Bookmark Manager, Clean Reader &amp; Audio on Android</title>
-  <meta name="description" content="Save Reels, social posts, web articles, and screenshots offline in <30ms. 12ms SQLite FTS5 search, auto screenshot OCR, offline Clean Reader + TTS Audio, and 1-click WhatsApp/Pocket/Chrome import. 100% local, zero account, zero full-screen ads." />
+  <meta name="description" content="Save Reels, social posts, web articles, and screenshots offline in <30ms. 12ms SQLite FTS5 search, auto screenshot OCR, offline Clean Reader + Audio TTS, and 1-click WhatsApp/Pocket/Chrome import. 100% local, zero account, zero full-screen ads." />
   <link rel="canonical" href="https://clipo.help/" />
   <link rel="alternate" hreflang="en" href="https://clipo.help/" />
   <link rel="alternate" hreflang="fr" href="https://clipo.help/fr/" />
+  <link rel="alternate" hreflang="es" href="https://clipo.help/es/" />
+  <link rel="alternate" hreflang="ar" href="https://clipo.help/ar/" />
+  <link rel="alternate" hreflang="pt" href="https://clipo.help/pt/" />
+  <link rel="alternate" hreflang="de" href="https://clipo.help/de/" />
   <link rel="alternate" hreflang="x-default" href="https://clipo.help/" />
   <link rel="icon" type="image/png" href="assets/icon.png" />
   <link rel="apple-touch-icon" href="assets/icon.png" />
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://clipo.help/" />
   <meta property="og:title" content="Clipo — Save Reels, Articles &amp; Screenshots Offline in 1 Tap" />
   <meta property="og:description" content="100% local-first Android organizer: <30ms share, 12ms search across 10,000 items, auto-OCR, offline Clean Reader + Audio, and 1-click Pocket/WhatsApp import. Zero account, zero cloud." />
-  <meta property="og:image" content="https://clipo.help/assets/how-it-works.jpg" />
+  <meta property="og:image" content="https://clipo.help/assets/en/feature_graphic.jpg" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="500" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Clipo — Save Reels, Articles &amp; Screenshots Offline in 1 Tap" />
   <meta name="twitter:description" content="100% local-first Android bookmark organizer &amp; offline reader. 12ms search, auto-OCR, offline TTS audio, no account, no cloud." />
-  <meta name="twitter:image" content="https://clipo.help/assets/how-it-works.jpg" />
+  <meta name="twitter:image" content="https://clipo.help/assets/en/feature_graphic.jpg" />
 
   <!-- Structured Data (SEO Rich Snippet) -->
   <script type="application/ld+json">
@@ -29,12 +36,19 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "Clipo",
+    "inLanguage": "en",
     "operatingSystem": "Android 7.0+",
     "applicationCategory": "ProductivityApplication",
     "softwareVersion": "1.5.0",
     "url": "https://clipo.help/",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.clipo.clipo",
     "image": "https://clipo.help/assets/icon.png",
+    "screenshot": [
+      "https://clipo.help/assets/en/screenshot_1.jpg",
+      "https://clipo.help/assets/en/screenshot_2.jpg",
+      "https://clipo.help/assets/en/screenshot_3.jpg",
+      "https://clipo.help/assets/en/screenshot_6.jpg"
+    ],
     "description": "100% local-first Android social bookmark manager, screenshot OCR organizer, and offline Clean Reader with built-in Text-to-Speech audio. Zero cloud servers, zero account required.",
     "offers": {
       "@type": "Offer",
@@ -61,9 +75,23 @@
         <a href="#moments">Why Clipo</a>
         <a href="#how-it-works">How it Works</a>
         <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
         <a href="pack.html">.clipo Viewer</a>
         <a href="privacy.html">Privacy</a>
-        <a class="lang-switch" href="fr/" hreflang="fr">FR</a>
+        <details class="lang-menu">
+          <summary aria-label="Choose language">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            EN &#9662;
+          </summary>
+          <div class="lang-menu-panel">
+            <a class="active" href="./" hreflang="en"><span>English</span><span class="lang-code">EN</span></a>
+            <a href="fr/" hreflang="fr"><span>Fran&ccedil;ais</span><span class="lang-code">FR</span></a>
+            <a href="es/" hreflang="es"><span>Espa&ntilde;ol</span><span class="lang-code">ES</span></a>
+            <a href="ar/" hreflang="ar"><span>&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</span><span class="lang-code">AR</span></a>
+            <a href="pt/" hreflang="pt"><span>Portugu&ecirc;s</span><span class="lang-code">PT</span></a>
+            <a href="de/" hreflang="de"><span>Deutsch</span><span class="lang-code">DE</span></a>
+          </div>
+        </details>
       </nav>
 
       <a class="nav-cta nav-cta-desktop" href="https://play.google.com/store/apps/details?id=com.clipo.clipo&amp;pcampaignid=web_share" target="_blank" rel="noopener">
@@ -83,9 +111,17 @@
       <a href="#moments">Why Clipo</a>
       <a href="#how-it-works">How it Works</a>
       <a href="#features">Features</a>
+      <a href="#screenshots">Screenshots</a>
       <a href="pack.html">.clipo Pack Viewer</a>
       <a href="privacy.html">Privacy Policy</a>
-      <a href="fr/" hreflang="fr">Version Fran&ccedil;aise (FR)</a>
+      <div class="lang-pills" aria-label="Languages">
+        <a class="lang-pill active" href="./" hreflang="en">EN</a>
+        <a class="lang-pill" href="fr/" hreflang="fr">FR</a>
+        <a class="lang-pill" href="es/" hreflang="es">ES</a>
+        <a class="lang-pill" href="ar/" hreflang="ar">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</a>
+        <a class="lang-pill" href="pt/" hreflang="pt">PT</a>
+        <a class="lang-pill" href="de/" hreflang="de">DE</a>
+      </div>
       <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.clipo.clipo&amp;pcampaignid=web_share" target="_blank" rel="noopener">
         Get on Google Play
       </a>
@@ -125,7 +161,7 @@
 
             <a class="btn-secondary" href="#features">
               Explore v1.5 features
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
               </svg>
             </a>
@@ -149,7 +185,7 @@
 
         <div class="hero-visual">
           <div class="hero-card-frame">
-            <img src="assets/screen-feed.jpg" alt="Clipo feed showing saved Instagram, TikTok, and social posts in one clean view" width="720" height="1280" />
+            <img src="assets/en/screenshot_2.jpg" alt="Clipo calm visual feed showing saved Instagram, TikTok, and YouTube links with 1-tap Done button" width="720" height="1280" />
           </div>
           <div class="hero-pills" aria-hidden="true">
             <div class="float-pill"><span>&#9889;</span> &lt;30ms Direct Share to folders</div>
@@ -255,7 +291,7 @@
         </div>
 
         <div class="how-visual">
-          <img src="assets/how-it-works.jpg" alt="How to use Clipo: 1. Tap Share, 2. Choose Clipo, 3. Saved across all platforms" width="1024" height="500" loading="lazy" />
+          <img src="assets/en/feature_graphic.jpg" alt="Clipo — 100% Private, No Account, 10 Languages. Save Reels and Posts in 1 Tap, Enjoy Calmly Later." width="1024" height="500" loading="lazy" />
         </div>
 
         <div class="steps-grid">
@@ -333,13 +369,13 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
             <h3>Tracker Shield, Widget v2 &amp; Quick Tile</h3>
-            <p>Automatically strips <code>utm_*</code>, <code>fbclid</code> &amp; <code>igshid</code> trackers, plus a visual Home Widget with 1-tap ✓ Done and an Android Quick Settings Tile.</p>
+            <p>Automatically strips <code>utm_*</code>, <code>fbclid</code> &amp; <code>igshid</code> trackers, plus a visual Home Widget with 1-tap &#10003; Done and an Android Quick Settings Tile.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Screenshots -->
+    <!-- Screenshots (8 localized screens) -->
     <section class="section section-alt" id="screenshots">
       <div class="container">
         <div class="section-header">
@@ -349,29 +385,37 @@
         </div>
 
         <div class="gallery-grid">
-          <figure class="shot-card" data-full="assets/screen-feed.jpg">
-            <img src="assets/screen-feed.jpg" alt="Clipo main feed with 1-click social sharing" width="720" height="1280" loading="lazy" />
-            <figcaption class="shot-caption">Save everything in 1 click</figcaption>
+          <figure class="shot-card" data-full="assets/en/screenshot_1.jpg">
+            <img src="assets/en/screenshot_1.jpg" alt="1-tap save from any Android app using the native Share sheet" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">1-tap Share from any app</figcaption>
           </figure>
-          <figure class="shot-card" data-full="assets/screen-reels.jpg">
-            <img src="assets/screen-reels.jpg" alt="Save viral Reels and TikTok videos in Clipo" width="720" height="1280" loading="lazy" />
-            <figcaption class="shot-caption">Reels &amp; short videos neatly organized</figcaption>
+          <figure class="shot-card" data-full="assets/en/screenshot_2.jpg">
+            <img src="assets/en/screenshot_2.jpg" alt="One calm visual feed with source filters and 1-tap Done button" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">Calm visual feed &amp; 1-tap Done &#10003;</figcaption>
           </figure>
-          <figure class="shot-card" data-full="assets/screen-explorer.jpg">
-            <img src="assets/screen-explorer.jpg" alt="Smart Explorer to filter and search saved links" width="720" height="1280" loading="lazy" />
-            <figcaption class="shot-caption">Smart Explorer &amp; 12ms FTS5 search</figcaption>
+          <figure class="shot-card" data-full="assets/en/screenshot_3.jpg">
+            <img src="assets/en/screenshot_3.jpg" alt="20:30 Evening Selection reminder, Home Widget, and All Caught Up ritual" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">20:30 Evening Selection &amp; Widget</figcaption>
           </figure>
-          <figure class="shot-card" data-full="assets/screen-media.jpg">
-            <img src="assets/screen-media.jpg" alt="Organize YouTube tutorials and Spotify podcasts" width="720" height="1280" loading="lazy" />
-            <figcaption class="shot-caption">YouTube videos &amp; Spotify podcasts</figcaption>
+          <figure class="shot-card" data-full="assets/en/screenshot_4.jpg">
+            <img src="assets/en/screenshot_4.jpg" alt="100% private and lightweight storage with biometric lock and encrypted backups" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">100% Private &amp; Biometric Lock</figcaption>
           </figure>
-          <figure class="shot-card" data-full="assets/screen-articles.jpg">
-            <img src="assets/screen-articles.jpg" alt="Offline Clean Reader and reading lists in Clipo" width="720" height="1280" loading="lazy" />
-            <figcaption class="shot-caption">Offline Clean Reader &amp; Audio TTS</figcaption>
+          <figure class="shot-card" data-full="assets/en/screenshot_5.jpg">
+            <img src="assets/en/screenshot_5.jpg" alt="Custom collections and smart tags to organize Reels, recipes, travel, and guides" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">Custom Collections &amp; Smart Tags</figcaption>
           </figure>
-          <figure class="shot-card" data-full="assets/screen-history.jpg">
-            <img src="assets/screen-history.jpg" alt="Safe trash with 30-day retention and 1-click restore" width="720" height="1280" loading="lazy" />
-            <figcaption class="shot-caption">30-day Trash &amp; 1-click restore</figcaption>
+          <figure class="shot-card" data-full="assets/en/screenshot_6.jpg">
+            <img src="assets/en/screenshot_6.jpg" alt="Smart Explorer instant offline FTS5 search finding saved links in 12ms" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">12ms Offline FTS5 Search</figcaption>
+          </figure>
+          <figure class="shot-card" data-full="assets/en/screenshot_7.jpg">
+            <img src="assets/en/screenshot_7.jpg" alt="Sleek OLED Dark Mode with Magazine, 2-Column Grid, and Compact views" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">OLED Dark Mode &amp; 3 Views</figcaption>
+          </figure>
+          <figure class="shot-card" data-full="assets/en/screenshot_8.jpg">
+            <img src="assets/en/screenshot_8.jpg" alt="30-day safe trash recovery and automatic duplicate link detection" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">30-Day Trash &amp; Duplicate Guard</figcaption>
           </figure>
         </div>
       </div>
@@ -388,7 +432,8 @@
               Clipo is an offline-first app with zero cloud servers and zero accounts. Your bookmarks, OCR text, highlights, notes, and collections stay strictly on your device.
             </p>
             <a class="btn-secondary" href="privacy.html">
-              Read the full Privacy Policy &rarr;
+              Read the full Privacy Policy
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </a>
           </div>
 
@@ -482,12 +527,20 @@
           <span>Clipo</span>
         </a>
         <div class="footer-links">
-          <a href="fr/">Fran&ccedil;ais</a>
           <a href="pack.html">.clipo Viewer</a>
           <a href="privacy.html">Privacy Policy</a>
           <a href="mailto:contact@clipo.help">contact@clipo.help</a>
           <a href="https://play.google.com/store/apps/details?id=com.clipo.clipo&amp;pcampaignid=web_share" target="_blank" rel="noopener">Google Play</a>
         </div>
+      </div>
+      <div class="footer-langs" aria-label="Available languages">
+        <span class="footer-langs-label">Languages:</span>
+        <a class="active" href="./" hreflang="en">English</a>
+        <a href="fr/" hreflang="fr">Fran&ccedil;ais</a>
+        <a href="es/" hreflang="es">Espa&ntilde;ol</a>
+        <a href="ar/" hreflang="ar">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</a>
+        <a href="pt/" hreflang="pt">Portugu&ecirc;s</a>
+        <a href="de/" hreflang="de">Deutsch</a>
       </div>
       <div class="footer-bottom">
         <span>&copy; 2026 Clipo &bull; clipo.help. All rights reserved.</span>
@@ -499,7 +552,10 @@
   <!-- Lightbox modal for screenshots -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
     <button class="lightbox-close" type="button" id="lightboxClose" aria-label="Close preview">&times;</button>
-    <img id="lightboxImg" src="" alt="Full size Clipo screenshot" />
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="Full size Clipo screenshot" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
   </div>
 
   <script>
@@ -519,23 +575,39 @@
         });
       }
 
+      document.addEventListener('click', function (e) {
+        document.querySelectorAll('.lang-menu[open]').forEach(function (d) {
+          if (!d.contains(e.target)) d.removeAttribute('open');
+        });
+      });
+
+      const cards = Array.from(document.querySelectorAll('.shot-card'));
       const lightbox = document.getElementById('lightbox');
       const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxCaption = document.getElementById('lightboxCaption');
       const closeBtn = document.getElementById('lightboxClose');
-      document.querySelectorAll('.shot-card').forEach(function (card) {
-        card.addEventListener('click', function () {
-          const src = card.getAttribute('data-full');
-          const img = card.querySelector('img');
-          if (src && lightbox && lightboxImg) {
-            lightboxImg.src = src;
-            lightboxImg.alt = img ? img.alt : 'Clipo screenshot';
-            lightbox.classList.add('open');
-          }
-        });
+      let currentIdx = -1;
+
+      function openAt(idx) {
+        if (idx < 0 || idx >= cards.length || !lightbox || !lightboxImg) return;
+        currentIdx = idx;
+        const card = cards[idx];
+        const src = card.getAttribute('data-full');
+        const img = card.querySelector('img');
+        const cap = card.querySelector('.shot-caption');
+        lightboxImg.src = src || '';
+        lightboxImg.alt = img ? img.alt : 'Clipo screenshot';
+        if (lightboxCaption) lightboxCaption.textContent = cap ? cap.textContent : '';
+        lightbox.classList.add('open');
+      }
+
+      cards.forEach(function (card, idx) {
+        card.addEventListener('click', function () { openAt(idx); });
       });
 
       function closeLightbox() {
         if (lightbox) lightbox.classList.remove('open');
+        currentIdx = -1;
       }
       if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
       if (lightbox) {
@@ -544,7 +616,10 @@
         });
       }
       document.addEventListener('keydown', function (e) {
+        if (!lightbox || !lightbox.classList.contains('open')) return;
         if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowRight') openAt((currentIdx + 1) % cards.length);
+        if (e.key === 'ArrowLeft') openAt((currentIdx - 1 + cards.length) % cards.length);
       });
     })();
   </script>

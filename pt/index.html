@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clipo — Organizador de Reels, artigos offline e leitor em &aacute;udio no Android</title>
+  <meta name="description" content="Salve Reels, posts, artigos web e prints offline em <30 ms. Busca SQLite FTS5 em 12 ms, OCR local automático, Clean Reader + Áudio TTS offline e importação em 1 clique do WhatsApp/Pocket/Chrome. 100% local, sem conta e sem anúncios em tela cheia." />
+  <link rel="canonical" href="https://clipo.help/pt/" />
+  <link rel="alternate" hreflang="en" href="https://clipo.help/" />
+  <link rel="alternate" hreflang="fr" href="https://clipo.help/fr/" />
+  <link rel="alternate" hreflang="es" href="https://clipo.help/es/" />
+  <link rel="alternate" hreflang="ar" href="https://clipo.help/ar/" />
+  <link rel="alternate" hreflang="pt" href="https://clipo.help/pt/" />
+  <link rel="alternate" hreflang="de" href="https://clipo.help/de/" />
+  <link rel="alternate" hreflang="x-default" href="https://clipo.help/" />
+  <link rel="icon" type="image/png" href="../assets/icon.png" />
+  <link rel="apple-touch-icon" href="../assets/icon.png" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://clipo.help/pt/" />
+  <meta property="og:title" content="Clipo — Salve Reels, artigos e prints offline em 1 toque" />
+  <meta property="og:description" content="Organizador Android 100% local: salvamento em <30 ms, busca em 12 ms entre 10.000 itens, OCR local, Clean Reader + Áudio offline e importação do Pocket/WhatsApp. Sem conta e sem nuvem." />
+  <meta property="og:image" content="https://clipo.help/assets/pt/feature_graphic.jpg" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="500" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Clipo — Salve Reels, artigos e prints offline em 1 toque" />
+  <meta name="twitter:description" content="Organizador de links e leitor offline 100% local para Android. Busca em 12 ms, OCR local, Áudio TTS, sem conta nem nuvem." />
+  <meta name="twitter:image" content="https://clipo.help/assets/pt/feature_graphic.jpg" />
+
+  <!-- Structured Data (SEO Rich Snippet) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Clipo",
+    "inLanguage": "pt",
+    "operatingSystem": "Android 7.0+",
+    "applicationCategory": "ProductivityApplication",
+    "softwareVersion": "1.5.0",
+    "url": "https://clipo.help/pt/",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.clipo.clipo",
+    "image": "https://clipo.help/assets/icon.png",
+    "screenshot": [
+      "https://clipo.help/assets/pt/screenshot_1.jpg",
+      "https://clipo.help/assets/pt/screenshot_2.jpg",
+      "https://clipo.help/assets/pt/screenshot_3.jpg",
+      "https://clipo.help/assets/pt/screenshot_6.jpg"
+    ],
+    "description": "Gerenciador de favoritos e posts 100% local para Android, com OCR de prints no dispositivo e Clean Reader offline com leitura em voz alta. Zero servidores na nuvem, sem conta.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "BRL"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand-link" href="./">
+        <img src="../assets/icon.png" alt="Ícone do app Clipo" width="36" height="36" />
+        <span class="brand-name">Clipo</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#moments">Por que Clipo</a>
+        <a href="#how-it-works">Como funciona</a>
+        <a href="#features">Recursos v1.5</a>
+        <a href="#screenshots">Capturas</a>
+        <a href="../pack.html">Leitor .clipo</a>
+        <a href="../privacy.html">Privacidade</a>
+        <details class="lang-menu">
+          <summary aria-label="Escolher idioma">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            PT &#9662;
+          </summary>
+          <div class="lang-menu-panel">
+            <a href="../" hreflang="en"><span>English</span><span class="lang-code">EN</span></a>
+            <a href="../fr/" hreflang="fr"><span>Fran&ccedil;ais</span><span class="lang-code">FR</span></a>
+            <a href="../es/" hreflang="es"><span>Espa&ntilde;ol</span><span class="lang-code">ES</span></a>
+            <a href="../ar/" hreflang="ar"><span>&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</span><span class="lang-code">AR</span></a>
+            <a class="active" href="./" hreflang="pt"><span>Portugu&ecirc;s</span><span class="lang-code">PT</span></a>
+            <a href="../de/" hreflang="de"><span>Deutsch</span><span class="lang-code">DE</span></a>
+          </div>
+        </details>
+      </nav>
+
+      <a class="nav-cta nav-cta-desktop" href="https://play.google.com/store/apps/details?id=com.clipo.clipo&amp;pcampaignid=web_share" target="_blank" rel="noopener">
+        Baixar no Google Play
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu de navegação" aria-expanded="false" id="menuToggle">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#moments">Por que Clipo</a>
+      <a href="#how-it-works">Como funciona</a>
+      <a href="#features">Recursos v1.5</a>
+      <a href="#screenshots">Capturas</a>
+      <a href="../pack.html">Leitor de pacotes .clipo</a>
+      <a href="../privacy.html">Pol&iacute;tica de privacidade</a>
+      <div class="lang-pills" aria-label="Idiomas">
+        <a class="lang-pill" href="../" hreflang="en">EN</a>
+        <a class="lang-pill" href="../fr/" hreflang="fr">FR</a>
+        <a class="lang-pill" href="../es/" hreflang="es">ES</a>
+        <a class="lang-pill" href="../ar/" hreflang="ar">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</a>
+        <a class="lang-pill active" href="./" hreflang="pt">PT</a>
+        <a class="lang-pill" href="../de/" hreflang="de">DE</a>
+      </div>
+      <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.clipo.clipo&amp;pcampaignid=web_share" target="_blank" rel="noopener">
+        Baixar no Google Play
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            v1.5 para Android &bull; 100% Local-First &bull; Sem conta
+          </div>
+          <h1>
+            Salve Reels, artigos e prints em 1 toque.
+            <span class="text-gradient">Curta com calma e offline.</span>
+          </h1>
+          <p class="hero-sub">
+            Pare de mandar links para voc&ecirc; mesmo no WhatsApp ou se perder em prints sem busca. O Clipo salva de qualquer app em menos de 30 ms, indexa prints com OCR no pr&oacute;prio celular, guarda artigos em cache para leitura e &aacute;udio offline e remove rastreadores de an&uacute;ncios automaticamente.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn-play" href="https://play.google.com/store/apps/details?id=com.clipo.clipo&amp;pcampaignid=web_share" target="_blank" rel="noopener">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M3.6 2.3A1.7 1.7 0 0 0 3 3.6v16.8a1.7 1.7 0 0 0 .6 1.3l.1.1 9.5-9.5v-.6L3.7 2.2l-.1.1Z" fill="#00D2FF" />
+                <path d="M16.4 15.5 13.2 12.3v-.6l3.2-3.2.1.1 3.8 2.2c1.1.6 1.1 1.6 0 2.3l-3.8 2.3-.1.1Z" fill="#FFD400" />
+                <path d="M16.5 15.4 13.2 12 3.6 21.7c.4.4 1 .4 1.7.1l11.2-6.4Z" fill="#FF3A44" />
+                <path d="M16.5 8.6 5.3 2.2c-.7-.4-1.3-.3-1.7.1L13.2 12l3.3-3.4Z" fill="#00F076" />
+              </svg>
+              <span class="btn-play-meta">
+                <span class="btn-play-small">Dispon&iacute;vel no</span>
+                <span class="btn-play-big">Google Play</span>
+              </span>
+            </a>
+
+            <a class="btn-secondary" href="#features">
+              Ver novidades v1.5
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12" /></svg>
+              Sem cadastro e 0 nuvem
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12" /></svg>
+              Zero an&uacute;ncios em tela cheia
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12" /></svg>
+              Importar Pocket / WhatsApp em 1 clique
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card-frame">
+            <img src="../assets/pt/screenshot_2.jpg" alt="Feed visual limpo do Clipo com posts salvos do Instagram, TikTok e YouTube e botão Visto em 1 toque" width="720" height="1280" />
+          </div>
+          <div class="hero-pills" aria-hidden="true">
+            <div class="float-pill"><span>&#9889;</span> Direct Share para pastas &lt;30 ms</div>
+            <div class="float-pill"><span>&#127911;</span> Clean Reader e &Aacute;udio offline</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Performance Strip -->
+    <section class="perf-strip" aria-label="Desempenho medido">
+      <div class="container">
+        <div class="perf-grid">
+          <div class="perf-stat">
+            <div class="perf-value">&lt;30 ms</div>
+            <div class="perf-label">Salvamento nativo ao compartilhar</div>
+          </div>
+          <div class="perf-stat">
+            <div class="perf-value">12 ms</div>
+            <div class="perf-label">Busca FTS5 em 10.000 itens</div>
+          </div>
+          <div class="perf-stat">
+            <div class="perf-value">~11 MB</div>
+            <div class="perf-label">Instala&ccedil;&atilde;o Android ultraleve</div>
+          </div>
+          <div class="perf-stat">
+            <div class="perf-value">0 Nuvem</div>
+            <div class="perf-label">100% SQLite local e privado</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real-life moments -->
+    <section class="section" id="moments">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Feito para a vida real</span>
+          <h2>Um s&oacute; lugar calmo para Reels, artigos e capturas de tela</h2>
+          <p>
+            Chega de conversas consigo mesmo no WhatsApp, galeria lotada de prints imposs&iacute;veis de achar ou perder favoritos quando um servi&ccedil;o na nuvem fecha.
+          </p>
+        </div>
+
+        <div class="moments-grid">
+          <article class="moment-card">
+            <div class="moment-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16"/><path d="M8 21l2-3"/><path d="M16 21l-2-3"/><circle cx="8.5" cy="15" r="1"/><circle cx="15.5" cy="15" r="1"/></svg>
+            </div>
+            <h3>Voos e metr&ocirc; (Modo Avi&atilde;o)</h3>
+            <p>Artigos s&atilde;o armazenados automaticamente em texto limpo sem distra&ccedil;&otilde;es e podem ser ouvidos offline com leitura em voz alta nativa.</p>
+          </article>
+
+          <article class="moment-card">
+            <div class="moment-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            </div>
+            <h3>No trabalho ou na aula</h3>
+            <p>Use o Android Direct Share para salvar qualquer Reel, thread ou artigo direto em suas 3 cole&ccedil;&otilde;es fixadas em 1 toque, sem sair do app atual.</p>
+          </article>
+
+          <article class="moment-card">
+            <div class="moment-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <h3>Prints pesquis&aacute;veis</h3>
+            <p>Compartilhe um print com o Clipo: o OCR local no celular indexa o texto automaticamente para voc&ecirc; achar receitas, notas ou endere&ccedil;os em 12 ms.</p>
+          </article>
+
+          <article class="moment-card">
+            <div class="moment-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            </div>
+            <h3>Sess&atilde;o Noturna anti-rolagem infinita</h3>
+            <p>Abra sua <strong>Sele&ccedil;&atilde;o da Noite</strong> &agrave;s 20h30, marque o que j&aacute; viu com 1 toque, chegue ao &laquo;Tudo em dia&raquo; e descanse sem culpa.</p>
+          </article>
+        </div>
+
+        <div class="platforms-box">
+          <div class="platforms-label">Funciona com links dos seus apps favoritos e importa diretamente de</div>
+          <div class="platform-pills">
+            <span class="platform-pill">Instagram e Reels</span>
+            <span class="platform-pill">TikTok</span>
+            <span class="platform-pill">YouTube e Shorts</span>
+            <span class="platform-pill">X (Twitter)</span>
+            <span class="platform-pill">Reddit</span>
+            <span class="platform-pill">Facebook</span>
+            <span class="platform-pill">WhatsApp (importar .txt)</span>
+            <span class="platform-pill">Pocket / Chrome (.html/.csv)</span>
+            <span class="platform-pill">Spotify e Web</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section section-alt" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Como funciona</span>
+          <h2>Um toque em Compartilhar &mdash; at&eacute; direto para uma pasta</h2>
+          <p>O Clipo usa um destino nativo ultraleve do Android sem qualquer atraso de inicializa&ccedil;&atilde;o.</p>
+        </div>
+
+        <div class="how-visual">
+          <img src="../assets/pt/feature_graphic.jpg" alt="Clipo — 100% Privado, Sem Conta, 10 Idiomas. Salve Reels e posts em 1 toque e curta depois com calma." width="1024" height="500" loading="lazy" />
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Toque em &laquo;Compartilhar&raquo;</h3>
+            <p>No Instagram, TikTok, X, Reddit, YouTube ou Chrome, basta usar o bot&atilde;o padr&atilde;o de Compartilhar do Android.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Escolha o Clipo ou uma pasta fixada</h3>
+            <p>Selecione o Clipo ou uma de suas 3 cole&ccedil;&otilde;es no Direct Share. Salvo em &lt;30 ms com rastreadores removidos.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Leia, ou&ccedil;a ou assista com calma</h3>
+            <p>Aproveite no feed <strong>Para ver</strong> / <strong>Vistos</strong>, no Clean Reader com &Aacute;udio ou na Sess&atilde;o Noturna guiada.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Novidades v1.5</span>
+          <h2>Engenharia avan&ccedil;ada, experi&ecirc;ncia leve e tranquila</h2>
+          <p>Constru&iacute;do 100% local desde o in&iacute;cio, sem excessos, sem login obrigat&oacute;rio e em 10 idiomas completos.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3>Clean Reader e &Aacute;udio TTS offline</h3>
+            <p>Artigos web ficam em cache local sem pop-ups de cookies (Papel, S&eacute;pia, OLED) e podem ser ouvidos offline de 0.85x a 1.5x.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3>OCR local autom&aacute;tico em prints</h3>
+            <p>L&ecirc; automaticamente o texto dentro das suas capturas de tela de forma privada no aparelho e indexa para busca FTS5 em 12 ms.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </div>
+            <h3>Importar WhatsApp, Pocket e Chrome</h3>
+            <p>Traga centenas de links em segundos de conversas exportadas do WhatsApp (<code>.txt</code>), Pocket (<code>.csv</code>) ou Chrome/Raindrop (<code>.html</code>).</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+            </div>
+            <h3>Destaques e Cart&otilde;es de Cita&ccedil;&atilde;o PNG</h3>
+            <p>Toque em qualquer par&aacute;grafo no leitor para salvar um destaque pesquis&aacute;vel ou exportar um cart&atilde;o PNG elegante para Stories e chats.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            </div>
+            <h3>Pacotes .clipo e Transfer&ecirc;ncia QR Wi-Fi</h3>
+            <p>Compartilhe cole&ccedil;&otilde;es como arquivos <code>.clipo</code> de 1 toque (<a href="../pack.html" style="color:var(--brand-blue);font-weight:700;">visualizar aqui</a>) ou transfira sua biblioteca via QR Wi-Fi local criptografado.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Escudo Anti-Rastreadores e Widget v2</h3>
+            <p>Remove <code>utm_*</code>, <code>fbclid</code> e <code>igshid</code> automaticamente, al&eacute;m de Widget visual com &#10003; Conclu&iacute;do em 1 toque e atalho nas Configura&ccedil;&otilde;es R&aacute;pidas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots (8 localized screens) -->
+    <section class="section section-alt" id="screenshots">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Por dentro do app</span>
+          <h2>Limpo, r&aacute;pido e feito para parecer natural</h2>
+          <p>Toque em qualquer captura para ampliar em tela cheia.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="shot-card" data-full="../assets/pt/screenshot_1.jpg">
+            <img src="../assets/pt/screenshot_1.jpg" alt="Salvamento em 1 toque de qualquer app pelo menu Compartilhar do Android" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">Salvar em 1 toque de qualquer app</figcaption>
+          </figure>
+          <figure class="shot-card" data-full="../assets/pt/screenshot_2.jpg">
+            <img src="../assets/pt/screenshot_2.jpg" alt="Feed visual calmo com filtros por rede social e botão Visto em 1 toque" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">Feed limpo e bot&atilde;o Feito &#10003;</figcaption>
+          </figure>
+          <figure class="shot-card" data-full="../assets/pt/screenshot_3.jpg">
+            <img src="../assets/pt/screenshot_3.jpg" alt="Seleção da Noite às 20:30, Widget de início e sensação de tudo em dia" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">Sele&ccedil;&atilde;o 20h30 e Widget na tela</figcaption>
+          </figure>
+          <figure class="shot-card" data-full="../assets/pt/screenshot_4.jpg">
+            <img src="../assets/pt/screenshot_4.jpg" alt="100% privado e leve com bloqueio biométrico e backup criptografado" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">100% Privado e Biometria</figcaption>
+          </figure>
+          <figure class="shot-card" data-full="../assets/pt/screenshot_5.jpg">
+            <img src="../assets/pt/screenshot_5.jpg" alt="Coleções personalizadas e tags inteligentes para organizar Reels e receitas" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">Cole&ccedil;&otilde;es e Tags inteligentes</figcaption>
+          </figure>
+          <figure class="shot-card" data-full="../assets/pt/screenshot_6.jpg">
+            <img src="../assets/pt/screenshot_6.jpg" alt="Explorador inteligente com busca FTS5 offline em 12 ms" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">Busca FTS5 offline em 12 ms</figcaption>
+          </figure>
+          <figure class="shot-card" data-full="../assets/pt/screenshot_7.jpg">
+            <img src="../assets/pt/screenshot_7.jpg" alt="Modo escuro OLED com visualizações Revista, Grade 2 colunas e Compacta" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">Modo Escuro OLED e 3 vis&otilde;es</figcaption>
+          </figure>
+          <figure class="shot-card" data-full="../assets/pt/screenshot_8.jpg">
+            <img src="../assets/pt/screenshot_8.jpg" alt="Lixeira segura de 30 dias e mesclagem automática de links duplicados" width="720" height="1280" loading="lazy" />
+            <figcaption class="shot-caption">Lixeira 30 dias e Antiduplicados</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy highlight -->
+    <section class="section" id="privacy">
+      <div class="container">
+        <div class="privacy-banner">
+          <div>
+            <span class="eyebrow"><span class="eyebrow-dot"></span> Privacidade desde o projeto</span>
+            <h2>O que voc&ecirc; salva pertence apenas a voc&ecirc;</h2>
+            <p>
+              O Clipo &eacute; um aplicativo offline-first sem servidores na nuvem e sem conta. Seus links, textos OCR, destaques, notas e pastas ficam estritamente no seu celular.
+            </p>
+            <a class="btn-secondary" href="../privacy.html">
+              Ler a Pol&iacute;tica de privacidade
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+
+          <ul class="privacy-list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12" /></svg>
+              <span><strong>Zero Conta e Zero Nuvem:</strong> Sem e-mail, sem senha e sem servidor de rastreamento.</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12" /></svg>
+              <span><strong>Escudo Anti-Rastreadores:</strong> Remove automaticamente par&acirc;metros publicit&aacute;rios das URLs salvas e compartilhadas.</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12" /></svg>
+              <span><strong>Biometria e Modo Discreto:</strong> Bloqueio por digital/rosto e prote&ccedil;&atilde;o contra prints (<code>FLAG_SECURE</code>).</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12" /></svg>
+              <span><strong>Transfer&ecirc;ncia local criptografada e backups:</strong> Envio celular a celular via QR Wi-Fi ou exporta&ccedil;&atilde;o <code>.json</code> / <code>.zip</code> quando quiser.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Perguntas frequentes</span>
+          <h2>Respostas r&aacute;pidas</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Posso migrar meus links antigos do Pocket, Chrome ou WhatsApp?</summary>
+            <p>Sim! Abra Configura&ccedil;&otilde;es &rarr; <strong>Importa&ccedil;&atilde;o em 1 clique</strong> e escolha sua conversa exportada do WhatsApp (<code>.txt</code>), arquivo do Pocket (<code>.csv</code> ou <code>.html</code>) ou favoritos do Chrome/Firefox/Raindrop (<code>.html</code>). O Clipo remove duplicados, limpa rastreadores e organiza tudo localmente em segundos.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Preciso de conta ou internet para ler artigos salvos?</summary>
+            <p>Nenhuma conta &eacute; necess&aacute;ria. Os artigos web ficam salvos em cache local no Clean Reader do Clipo para ler ou ouvir com a s&iacute;ntese de voz do Android mesmo no Modo Avi&atilde;o.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>O Clipo envia meus prints para a nuvem para fazer OCR?</summary>
+            <p>Nunca. O Clipo realiza OCR 100% no dispositivo usando o Google Play Services ML Kit, garantindo que toda extra&ccedil;&atilde;o de texto aconte&ccedil;a localmente no seu aparelho.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Como transfiro minha biblioteca para um celular Android novo sem nuvem?</summary>
+            <p>Abra Configura&ccedil;&otilde;es &rarr; <strong>Transfer&ecirc;ncia Celular a Celular (QR)</strong> para enviar toda a sua biblioteca por Wi-Fi local criptografado em segundos, ou exporte um backup <code>.json</code> / <code>.zip</code>.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>O Clipo &eacute; gr&aacute;tis e sem an&uacute;ncios pop-up?</summary>
+            <p>Sim! O Clipo &eacute; gratuito e sem an&uacute;ncios intersticiais em tela cheia&mdash;apenas cards nativos discretos com controle LGPD/GDPR. Seus links salvos nunca s&atilde;o compartilhados com anunciantes.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-box">
+          <h2>Salve em 1 segundo. Leia, ou&ccedil;a e aproveite offline.</h2>
+          <p>Baixe o Clipo no Android e re&uacute;na todos os seus Reels, artigos, threads e prints em uma biblioteca calma e privada.</p>
+          <a class="btn-play" href="https://play.google.com/store/apps/details?id=com.clipo.clipo&amp;pcampaignid=web_share" target="_blank" rel="noopener">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3.6 2.3A1.7 1.7 0 0 0 3 3.6v16.8a1.7 1.7 0 0 0 .6 1.3l.1.1 9.5-9.5v-.6L3.7 2.2l-.1.1Z" fill="#00D2FF" />
+              <path d="M16.4 15.5 13.2 12.3v-.6l3.2-3.2.1.1 3.8 2.2c1.1.6 1.1 1.6 0 2.3l-3.8 2.3-.1.1Z" fill="#FFD400" />
+              <path d="M16.5 15.4 13.2 12 3.6 21.7c.4.4 1 .4 1.7.1l11.2-6.4Z" fill="#FF3A44" />
+              <path d="M16.5 8.6 5.3 2.2c-.7-.4-1.3-.3-1.7.1L13.2 12l3.3-3.4Z" fill="#00F076" />
+            </svg>
+            <span class="btn-play-meta">
+              <span class="btn-play-small">Dispon&iacute;vel no</span>
+              <span class="btn-play-big">Google Play</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="footer-brand" href="./">
+          <img src="../assets/icon.png" alt="Logo do Clipo" width="34" height="34" />
+          <span>Clipo</span>
+        </a>
+        <div class="footer-links">
+          <a href="../pack.html">Leitor .clipo</a>
+          <a href="../privacy.html">Privacidade</a>
+          <a href="mailto:contact@clipo.help">contact@clipo.help</a>
+          <a href="https://play.google.com/store/apps/details?id=com.clipo.clipo&amp;pcampaignid=web_share" target="_blank" rel="noopener">Google Play</a>
+        </div>
+      </div>
+      <div class="footer-langs" aria-label="Idiomas disponíveis">
+        <span class="footer-langs-label">Idiomas:</span>
+        <a href="../" hreflang="en">English</a>
+        <a href="../fr/" hreflang="fr">Fran&ccedil;ais</a>
+        <a href="../es/" hreflang="es">Espa&ntilde;ol</a>
+        <a href="../ar/" hreflang="ar">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</a>
+        <a class="active" href="./" hreflang="pt">Portugu&ecirc;s</a>
+        <a href="../de/" hreflang="de">Deutsch</a>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Clipo &bull; clipo.help. Todos os direitos reservados.</span>
+        <span>O Clipo &eacute; um organizador pessoal independente de favoritos e links, sem afilia&ccedil;&atilde;o com Facebook, Instagram, TikTok, Reddit, X, LinkedIn, Spotify, WhatsApp, Pocket ou YouTube.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox modal for screenshots -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pré-visualização de captura">
+    <button class="lightbox-close" type="button" id="lightboxClose" aria-label="Fechar pré-visualização">&times;</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="Captura do Clipo em tamanho real" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('menuToggle');
+      const menu = document.getElementById('mobileMenu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          const open = menu.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', String(open));
+        });
+        menu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            menu.classList.remove('open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      document.addEventListener('click', function (e) {
+        document.querySelectorAll('.lang-menu[open]').forEach(function (d) {
+          if (!d.contains(e.target)) d.removeAttribute('open');
+        });
+      });
+
+      const cards = Array.from(document.querySelectorAll('.shot-card'));
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxCaption = document.getElementById('lightboxCaption');
+      const closeBtn = document.getElementById('lightboxClose');
+      let currentIdx = -1;
+
+      function openAt(idx) {
+        if (idx < 0 || idx >= cards.length || !lightbox || !lightboxImg) return;
+        currentIdx = idx;
+        const card = cards[idx];
+        const src = card.getAttribute('data-full');
+        const img = card.querySelector('img');
+        const cap = card.querySelector('.shot-caption');
+        lightboxImg.src = src || '';
+        lightboxImg.alt = img ? img.alt : 'Captura do Clipo';
+        if (lightboxCaption) lightboxCaption.textContent = cap ? cap.textContent : '';
+        lightbox.classList.add('open');
+      }
+
+      cards.forEach(function (card, idx) {
+        card.addEventListener('click', function () { openAt(idx); });
+      });
+
+      function closeLightbox() {
+        if (lightbox) lightbox.classList.remove('open');
+        currentIdx = -1;
+      }
+      if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
+      if (lightbox) {
+        lightbox.addEventListener('click', function (e) {
+          if (e.target === lightbox) closeLightbox();
+        });
+      }
+      document.addEventListener('keydown', function (e) {
+        if (!lightbox || !lightbox.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowRight') openAt((currentIdx + 1) % cards.length);
+        if (e.key === 'ArrowLeft') openAt((currentIdx - 1 + cards.length) % cards.length);
+      });
+    })();
+  </script>
+</body>
+</html>
