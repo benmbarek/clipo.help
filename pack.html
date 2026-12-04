@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clipo — Local .clipo Collection Pack Viewer (0 Cloud)</title>
+  <meta name="description" content="Preview any shared .clipo collection pack privately right in your browser (100% client-side, zero upload) or open it in 1 tap inside Clipo on Android." />
+  <link rel="canonical" href="https://clipo.help/pack.html" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand-link" href="./">
+        <img src="assets/icon.png" alt="Clipo icon" width="36" height="36" />
+        <span class="brand-name">Clipo</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="./">Home</a>
+        <a href="fr/">Fran&ccedil;ais</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.clipo.clipo&amp;pcampaignid=web_share" target="_blank" rel="noopener">
+        Get Clipo on Android
+      </a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container" style="max-width: 820px;">
+      <div class="section-header" style="margin-bottom: 32px;">
+        <span class="section-tag">100% Client-Side &bull; Zero Upload</span>
+        <h1>Preview any <code>.clipo</code> Collection Pack</h1>
+        <p>
+          Received a <code>.clipo</code> pack from a friend on WhatsApp or Telegram? On Android, tap the file to import it directly into Clipo in 1 tap&mdash;or drop it below to browse it locally in your browser without sending a single byte to any server.
+        </p>
+      </div>
+
+      <div class="pack-dropzone" id="dropzone" tabindex="0" role="button" aria-label="Select a .clipo file">
+        <input type="file" id="fileInput" accept=".clipo,.json,application/json" style="display:none;" />
+        <h3 style="margin-bottom: 6px;">Drop a <code>.clipo</code> file here or click to choose</h3>
+        <p style="margin: 0; color: var(--ink-muted); font-size: 0.92rem;">
+          Parsed strictly inside your browser &bull; Zero cloud servers &bull; Validated public links only
+        </p>
+      </div>
+
+      <div id="packError" style="display:none; margin-top:16px; padding:14px 16px; border-radius:12px; background:#fef2f2; color:#b91c1c; font-weight:600;"></div>
+
+      <section id="packResult" style="display:none; margin-top: 28px;">
+        <div class="doc-card" style="padding: 24px;">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;">
+            <div>
+              <h2 id="colName" style="margin-bottom: 4px;"></h2>
+              <p id="colMeta" style="margin: 0; color: var(--ink-muted); font-size: 0.92rem;"></p>
+            </div>
+            <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.clipo.clipo&amp;pcampaignid=web_share" target="_blank" rel="noopener">
+              Import in 1 Tap with Clipo
+            </a>
+          </div>
+          <div class="pack-list" id="packItems"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Clipo &bull; clipo.help &mdash; 100% Local-First</span>
+        <a href="./">Back to clipo.help</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const dropzone = document.getElementById('dropzone');
+      const fileInput = document.getElementById('fileInput');
+      const errBox = document.getElementById('packError');
+      const resultBox = document.getElementById('packResult');
+      const colNameEl = document.getElementById('colName');
+      const colMetaEl = document.getElementById('colMeta');
+      const itemsEl = document.getElementById('packItems');
+
+      function showError(msg) {
+        errBox.textContent = msg;
+        errBox.style.display = 'block';
+        resultBox.style.display = 'none';
+      }
+
+      function isSafeHttpUrl(raw) {
+        try {
+          const u = new URL(raw);
+          return u.protocol === 'https:' || u.protocol === 'http:';
+        } catch (_) {
+          return false;
+        }
+      }
+
+      function renderPack(data) {
+        if (!data || data.schema !== 'clipo_collection_pack_v1' || !data.collection || !Array.isArray(data.items)) {
+          showError('This file is not a valid Clipo v1 collection pack (.clipo).');
+          return;
+        }
+        errBox.style.display = 'none';
+        colNameEl.textContent = String(data.collection.name || 'Shared Collection');
+        const safeItems = data.items.filter(function (it) {
+          return it && typeof it.url === 'string' && isSafeHttpUrl(it.url);
+        });
+        colMetaEl.textContent = safeItems.length + ' verified public link(s)' + (data.collection.description ? ' • ' + String(data.collection.description) : '');
+
+        itemsEl.innerHTML = '';
+        safeItems.forEach(function (item, idx) {
+          const card = document.createElement('div');
+          card.className = 'pack-item';
+
+          const left = document.createElement('div');
+          left.style.minWidth = '0';
+
+          const title = document.createElement('div');
+          title.className = 'pack-item-title';
+          title.textContent = (idx + 1) + '. ' + String(item.title || item.url);
+
+          const urlDiv = document.createElement('div');
+          urlDiv.className = 'pack-item-url';
+          urlDiv.textContent = item.url;
+
+          left.appendChild(title);
+          left.appendChild(urlDiv);
+
+          const openLink = document.createElement('a');
+          openLink.href = item.url;
+          openLink.target = '_blank';
+          openLink.rel = 'noopener noreferrer';
+          openLink.className = 'lang-switch';
+          openLink.textContent = 'Open ↗';
+
+          card.appendChild(left);
+          card.appendChild(openLink);
+          itemsEl.appendChild(card);
+        });
+        resultBox.style.display = 'block';
+      }
+
+      function handleFile(file) {
+        if (!file) return;
+        if (file.size > 4 * 1024 * 1024) {
+          showError('File exceeds 4 MB safety limit.');
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = function () {
+          try {
+            const parsed = JSON.parse(String(reader.result || ''));
+            renderPack(parsed);
+          } catch (_) {
+            showError('Could not parse JSON inside this .clipo file.');
+          }
+        };
+        reader.readAsText(file);
+      }
+
+      dropzone.addEventListener('click', function () { fileInput.click(); });
+      dropzone.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fileInput.click(); }
+      });
+      fileInput.addEventListener('change', function () {
+        if (fileInput.files && fileInput.files[0]) handleFile(fileInput.files[0]);
+      });
+      dropzone.addEventListener('dragover', function (e) {
+        e.preventDefault();
+        dropzone.classList.add('dragover');
+      });
+      dropzone.addEventListener('dragleave', function () {
+        dropzone.classList.remove('dragover');
+      });
+      dropzone.addEventListener('drop', function (e) {
+        e.preventDefault();
+        dropzone.classList.remove('dragover');
+        if (e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]) {
+          handleFile(e.dataTransfer.files[0]);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

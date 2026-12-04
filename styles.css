@@ -973,3 +973,110 @@ a {
     display: none !important;
   }
 }
+
+/* v1.5 Performance Proof Strip, Language Switch & Local .clipo Viewer */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  transition: border-color 0.18s ease, color 0.18s ease;
+}
+
+.lang-switch:hover {
+  border-color: var(--brand-blue);
+  color: var(--brand-blue);
+}
+
+.perf-strip {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 26px 0;
+}
+
+.perf-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.perf-stat {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  text-align: center;
+}
+
+.perf-value {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  font-size: 1.55rem;
+  font-weight: 800;
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  line-height: 1.15;
+}
+
+.perf-label {
+  margin-top: 4px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.pack-dropzone {
+  border: 2px dashed var(--brand-azure);
+  background: rgba(2, 132, 199, 0.04);
+  border-radius: var(--radius-lg);
+  padding: 40px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.pack-dropzone.dragover {
+  background: rgba(6, 182, 212, 0.12);
+  border-color: var(--brand-teal);
+}
+
+.pack-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.pack-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.pack-item-title {
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 3px;
+}
+
+.pack-item-url {
+  font-size: 0.83rem;
+  color: var(--brand-azure);
+  word-break: break-all;
+}
+
+@media (max-width: 720px) {
+  .perf-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
